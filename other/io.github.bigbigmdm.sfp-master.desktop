@@ -2,7 +2,7 @@
 Version=1.0
 Type=Application
 Name=SFP-Master
-Icon=io.github.bigbigmdm.sfp-master.png
+Icon=io.github.bigbigmdm.sfp-master
 Exec=SFP-Master
 NoDisplay=false
 Categories=Electronics;Development;
