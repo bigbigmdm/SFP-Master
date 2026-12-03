@@ -88,8 +88,8 @@
   <release version="1.1.2" date="2026-11-17" urgency="medium">
     <description>
          <p>Added: Factory passwords scanner.</p>
-         <p>Added: parsing of manufacturer name and serial number.</p>
-         <p>Added: parsing of transceiver standards.</p>
+         <p>Added: Parsing of manufacturer name and serial number.</p>
+         <p>Added: Parsing of transceiver standards.</p>
          <p>Added: Icons in various sizes.</p>
          <p>Changed names of meta and desktop files with freedesktop specifications.</p>
          <p>Removed old icon folder /pixmaps</p>

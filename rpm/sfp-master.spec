@@ -13,7 +13,7 @@
 # GNU General Public License for more details.
 
 Name: sfp-master
-Version: 1.1.1
+Version: 1.1.2
 Release: 1%dist
 
 Summary: Reading, writing SFP modules data
@@ -135,7 +135,7 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/*.xml
 %license LICENSE
 
 %changelog
-* Wed Nov 25 2026 Mikhail Medvedev 1.1.1-2
+* Wed Dec 03 2026 Mikhail Medvedev 1.1.2-1
 - Added factory passwords scanner
 - Added parsing of manufacturer name and serial number
 - Added parsing of transceiver standards
