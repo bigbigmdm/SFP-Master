@@ -178,5 +178,5 @@ Anyone can add or improve a translation by making a pull request.
 Translations files are located in:
 [language/](https://github.com/bigbigmdm/SFP-Master/tree/main/language) 
 
-You can also add translation to the desktop file ([SFP-Master.desktop](https://github.com/bigbigmdm/SFP-Master/blob/main/other/SFP-Master.desktop)).
+You can also add translation to the desktop file ([io.github.bigbigmdm.sfp-master.desktop](https://github.com/bigbigmdm/SFP-Master/blob/main/other/io.github.bigbigmdm.sfp-master.desktop)).
 
