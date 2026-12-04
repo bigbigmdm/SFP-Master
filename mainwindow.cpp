@@ -61,6 +61,7 @@ static const struct { const char *name; uint32_t pw; } kKnownPasswords[] = {
     {"Ubiquiti-QSFP", 0x51534650}, // "QSFP" OM-QSFP28-SR4
     // Community-contributed (FSBox firmware dump); vendor not attributed.
     {"SFP+",          0x5346502b},
+    {"ESFP",          0x45534650},
     {"8472",          0x38343732},
     {"8473",          0x38343733},
     {"XGRD",          0x58475244},
