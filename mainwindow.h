@@ -31,6 +31,9 @@ extern "C" {
 #include "ch34x_i2c.h"
 }
 
+class QLineEdit;
+class QLabel;
+
 namespace Ui {
 class MainWindow;
 }
@@ -44,8 +47,7 @@ public:
     ~MainWindow();
 
 public slots:
-    void receiveID(uint8_t);
-    void receiveUserPass(uint32_t addr, uint32_t passw);
+    void receiveSelection(int mode, uint32_t addr, uint32_t pass);
 
 private slots:
     void showEvent(QShowEvent* event);
@@ -69,6 +71,10 @@ private slots:
     void on_lineEdit_925_editingFinished();
     void on_lineEdit_50125_editingFinished();
     void on_lineEdit_62125_editingFinished();
+    void on_lineEdit_om3_editingFinished();
+    void on_lineEdit_om4cu_editingFinished();
+    void on_lineEdit_vpn_editingFinished();
+    void on_lineEdit_vprod_editingFinished();
     void on_lineEdit_day_editingFinished();
     void on_lineEdit_mon_editingFinished();
     void on_lineEdit_year_editingFinished();
@@ -78,6 +84,7 @@ private slots:
     void on_actionRead_SFP_triggered();
     void on_actionWrite_to_SFP_triggered();
     void on_actionSet_module_password_triggered();
+    void on_actionScan_module_password_triggered();
     void on_actionAbout_triggered();
     void on_actionUndo_triggered();
     void on_actionRedo_triggered();
@@ -105,6 +112,19 @@ private:
     void crc32show();
     void checkSumsUpdate();
     void writePassword();
+    int writeAndVerify(uint8_t *buf, int size, uint32_t password, bool usePassword, uint32_t passAddr, QStringList *ranges);
+    int probeWriteUnlock(uint32_t password, bool usePassword, int probeOff);
+    void complianceToCheckboxes();   // EEPROM bytes 3-10 -> checkbox states
+    void checkboxesToCompliance();   // checkbox states -> EEPROM bytes 3-10
+    // A2h vendor strings: show as text when printable, else as editable hex,
+    // never rewrite unless the user edited them, and never clobber the tail.
+    void vendorStrToField(QLineEdit *field, QLabel *label, const QString &baseLabel,
+                          int off, int len, QByteArray &orig, bool &isHex);
+    void fieldToVendorStr(QLineEdit *field, int off, int len,
+                          const QByteArray &orig, bool isHex);
+    QByteArray vpnOrig, vprodOrig;   // original A2h bytes captured on parse
+    bool vpnHex = false, vprodHex = false;
+    bool vpnDirty = false, vprodDirty = false;
     uint_least32_t Crc32(QByteArray &buf, size_t len);
     int calcSize();
     QTimer *timer;
