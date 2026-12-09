@@ -1,19 +1,20 @@
 Source: sfp-master
 Section: devel
-Priority: optional
 Maintainer: Mikhail Medvedev <e-ink-reader@yandex.ru>
 Build-Depends:
+ debhelper-compat (= 14),
+ dh-sequence-single-binary,
+ architecture-is-little-endian,
  cmake,
- debhelper-compat (= 13),
  libusb-1.0-0-dev,
+ linguist-qt6,
  pkgconf,
  qt6-base-dev,
- qt6-tools-dev,
- linguist-qt6,
- qt6-l10n-tools,
  qt6-base-dev-tools,
+ qt6-l10n-tools,
+ qt6-tools-dev,
  qt6-tools-dev-tools,
- systemd-dev (>= 253-2~) | udev (<< 253-2~),
+ systemd-dev (>= 253-2~) | udev (<< 253-2~)
 Standards-Version: 4.7.4
 Homepage: https://github.com/bigbigmdm/SFP-Master
 Vcs-Git: https://github.com/bigbigmdm/SFP-Master.git -b debian/latest
@@ -22,7 +23,6 @@ Rules-Requires-Root: no
 
 Package: sfp-master
 Architecture: any
-Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Free software programmer of optical SFP modules for CH341a devices
  It can be used to read, write and save SFP module data to the computer.
  The SFP-Master makes respect to QHexEdit2 hex editor and ch341prog. It requires

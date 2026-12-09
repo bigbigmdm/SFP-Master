@@ -4,7 +4,7 @@ Upstream-Contact: Mikhail Medvedev e-ink-reader@yandex.ru
 Source: https://github.com/bigbigmdm/SFP-Master
 
 Files: *
-Copyright: 2023-2024 Mikhail Medvedev <e-ink-reader@yandex.ru>
+Copyright: 2023-2026 Mikhail Medvedev <e-ink-reader@yandex.ru>
 License: GPL-3+
 
 Files:  other/*metainfo.xml
@@ -15,12 +15,20 @@ Files: language/SFP-Master_hu_HU.ts
 Copyright: 2024 Charles K Barcza <https://github.com/blackPantherOS>
 License: GPL-3+
 
+Files: language/SFP-Master_pt_BR.ts
+Copyright: 2024 Alexandre C. Leite <https://github.com/alexandrecleite>
+License: GPL-3+
+
 Files: language/SFP-Master_it_IT.ts
 Copyright: 2024 Giovanni Scafora <https://github.com/giovanni69>
 License: GPL-3+
 
 Files: language/SFP-Master_de_DE.ts
 Copyright: 2025 wucke13 <https://github.com/wucke13>
+License: GPL-3+
+
+Files: language/SFP-Master_zh_Hans.ts
+Copyright: 2025 taotieren <https://github.com/taotieren>
 License: GPL-3+
 
 Files: build_all.sh
