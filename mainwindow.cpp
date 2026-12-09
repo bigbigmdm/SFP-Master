@@ -1130,7 +1130,7 @@ void MainWindow::writePassword()
            {
 
                  //res = ch341writeEEPROM_param(buf1.get(), currentPass.address+i, static_cast<uint32_t>(0x01), 0x08, 0x11);  //- correct writting first 0x17f
-                 res = res = ch34xi2cBlockWrite(buf.get(), currentPass.address, 0x04, 0x08, 0x11);
+                 res = ch34xi2cBlockWrite(buf.get(), currentPass.address, 0x04, 0x08, 0x11);
                  if (res < 0)
                  {
                      QMessageBox::about(this, tr("Error"), tr("Error writing SFP module data."));
