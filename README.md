@@ -145,6 +145,14 @@ sudo add-apt-repository ppa:bigmdm/sfp-master
 sudo apt update
 sudo apt install sfp-master
 ``` 
+- To install on MacOS using `Homebrew`, run the following commands:
+```
+brew tap bigbigmdm/sfp-master
+brew trust bigbigmdm/sfp-master
+brew install --cask sfp-master
+```
+For more details, see
+[this](https://github.com/bigbigmdm/homebrew-sfp-master) guide.
 
 <a href="https://repology.org/project/sfp-master/versions">
     <img src="https://repology.org/badge/vertical-allrepos/sfp-master.svg" alt="Packaging status" align="right">
